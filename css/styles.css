@@ -47,6 +47,10 @@ a {
     text-decoration: none;
 }
 
+a:hover {
+    text-decoration: underline;
+}
+
 img {
     max-width: 100%;
     display: block;
@@ -66,18 +70,6 @@ h3 {
     line-height: 1.2;
 }
 
-h1 {
-    font-size: 2.5rem;
-}
-
-h2 {
-    font-size: 2rem;
-}
-
-h3 {
-    font-size: 1.4rem;
-}
-
 p {
     margin-bottom: var(--space-md);
 }
@@ -93,7 +85,7 @@ button:focus-visible {
 /* ---------------------------- */
 
 section {
-    padding: var(--space-2xl) var(--space-md);
+    padding: var(--space-lg) var(--space-md);
 }
 
 /* ------------------------------ */
@@ -103,6 +95,11 @@ section {
     align-items: center;
     justify-content: space-between;
     gap: var(--space-md);
+    margin: 20px;
+}
+
+.logo:hover {
+    text-decoration: none;
 }
 
 .navigation {
@@ -112,6 +109,7 @@ section {
 }
 
 /* --------------------- */
+
 
 .hero {
     display: flex;
@@ -198,11 +196,9 @@ section {
 /* ---------------------------------- */
 
 #about,
-#contact {
-    width: 90%;
-    max-width: var(--container-width);
-    margin-left: auto;
-    margin-right: auto;
+#contact,
+.footer {
+    text-align: center;
 }
 
 .header {
