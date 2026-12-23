@@ -207,6 +207,33 @@ main {
     font-weight: bold;
 }
 
+/* =========== Filters Design =========== */
+
+.hidden {
+    display: none;
+}
+
+.cake-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 24px 0;
+}
+
+.cake-filters button {
+    padding: 10px 18px;
+    border: 1px solid var(--color-accent);
+    border-radius: 30px;
+    background-color: var(--color-white);
+    color: var(--color-primary);
+    cursor: pointer;
+}
+
+.cake-filters .active {
+    background-color: var(--color-accent);
+    color: var(--color-white);
+}
+
 
 /* ========== Responsive Design ========== */
 
@@ -248,6 +275,12 @@ main {
         grid-template-columns: repeat(2, 1fr);
     }
 
+    main {
+        padding-top: 130px;
+    }
+}
+
+@media (min-width: 667px) {
     main {
         padding-top: 100px;
     }
