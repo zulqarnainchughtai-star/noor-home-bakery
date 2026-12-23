@@ -127,6 +127,10 @@ noor-home-bakery/
 └── DECISIONS.md
 ```
 
+## 🌐 Live Website
+
+https://zulqarnainchughtai-star.github.io/noor-home-bakery/
+
 ---
 
 ## 🎯 Project Purpose
