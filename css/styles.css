@@ -1,4 +1,7 @@
+
+/* ---------- Design System --------- */
 :root {
+    /* Colours */
     --color-background: #F7F1E8;
     --color-primary: #4A3027;
     --color-accent: #B76E52;
@@ -7,9 +10,11 @@
     --color-text: #3D302A;
     --color-muted: #72584D;
 
+    /* Typography */
     --font-heading: Georgia, "Times New Roman", serif;
     --font-body: Arial, Helvetica, sans-serif;
 
+    /* Spacing */
     --space-xs: 4px;
     --space-sm: 8px;
     --space-md: 16px;
@@ -18,12 +23,13 @@
     --space-2xl: 48px;
     --space-3xl: 64px;
 
-    --container-width: 1200px;
-
+    /* Effects */
     --border-radius: 12px;
     --shadow: 0 4px 14px rgba(74, 48, 39, 0.10);
 }
 
+
+/* ---------- Global Styles --------- */
 * {
     margin: 0;
     padding: 0;
@@ -60,8 +66,8 @@ ul {
     list-style: none;
 }
 
-/* ------------------------ */
 
+/* ---------- Typography --------- */
 h1,
 h2, 
 h3 {
@@ -74,22 +80,22 @@ p {
     margin-bottom: var(--space-md);
 }
 
-/* ------------------------- */
 
+/* ---------- Accessibility and Focus --------- */
 a:focus-visible,
 button:focus-visible {
     outline: 3px solid var(--color-accent);
     outline-offset: 4px;
 }
 
-/* ---------------------------- */
 
+/* ---------- Section spacing --------- */
 section {
     padding: var(--space-lg) var(--space-md);
 }
 
-/* ------------------------------ */
 
+/* ---------- Header and Navigation --------- */
 .header {
     display: flex;
     align-items: center;
@@ -108,9 +114,8 @@ section {
     gap: var(--space-lg);
 }
 
-/* --------------------- */
 
-
+/* ---------- Hero Section --------- */
 .hero {
     display: flex;
     align-items: center;
@@ -130,16 +135,16 @@ section {
     object-fit: cover;
 }
 
-/* --------------------------- */
 
+/* ---------- Cake Catalogue --------- */
 .cake-grid {
     display: grid;
     grid-template-columns: repeat(autofit, minmax(220px, 1fr));
     gap: var(--space-lg);
 }
 
-/* ----------------------- */
 
+/* ---------- Cake Cards --------- */
 .cake-card {
     display: flex;
     flex-direction: column;
@@ -182,6 +187,8 @@ section {
     margin-bottom: var(--space-md);
 }
 
+
+/* ---------- Cake Order Link --------- */
 .cake-card a {
     display: inline-block;
     margin-top: auto;
@@ -193,7 +200,7 @@ section {
 }
 
 
-/* ---------------------------------- */
+/* ========== Responsive Design ========== */
 
 #about,
 #contact,
@@ -201,6 +208,7 @@ section {
     text-align: center;
 }
 
+/* Header navigation */
 .header {
     flex-wrap: wrap;
 }
@@ -209,7 +217,8 @@ section {
     flex-wrap: wrap;
 }
 
-/* Mobile */
+
+/* ---------- Mobile --------- */
 .hero {
     flex-direction: column;
     align-items: center;
@@ -219,13 +228,9 @@ section {
     grid-template-columns: 1fr;
 }
 
-.cake-card {
-    width: 100%;
-}
 
-
-/* Tablets */
-@media (min-width: 768px) {
+/* ---------- Tablets --------- */
+@media (min-width: 595px) {
     .hero {
         flex-direction: row;
         justify-content: space-between;
@@ -237,7 +242,7 @@ section {
 }
 
 
-/* Desktop and above */
+/* ---------- Desktops --------- */
 @media (min-width: 1024px) {
     .cake-grid {
         grid-template-columns: repeat(3, 1fr);
@@ -245,8 +250,7 @@ section {
 }
 
 
-/* Large Desktop */
-
+/* ---------- Large Desktops --------- */
 @media (min-width: 1440px) {
     .cake-grid {
         grid-template-columns: repeat(4, 1fr);
