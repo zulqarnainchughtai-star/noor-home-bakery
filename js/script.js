@@ -26,7 +26,7 @@ function filterCakes(selectedCategory) {
 
         } else {
 
-            cake.classList.add(".hidden");
+            cake.classList.add("hidden");
 
         }
     });
