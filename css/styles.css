@@ -101,7 +101,15 @@ section {
     align-items: center;
     justify-content: space-between;
     gap: var(--space-md);
-    margin: 20px;
+    padding: 20px;
+    position: fixed;
+    width: 100%;
+    background-color: var(--color-background);
+    border-bottom: 2px solid var(--color-accent);
+}
+
+main {
+    padding-top: 130px;
 }
 
 .logo:hover {
@@ -238,6 +246,10 @@ section {
     
     .cake-grid {
         grid-template-columns: repeat(2, 1fr);
+    }
+
+    main {
+        padding-top: 100px;
     }
 }
 
