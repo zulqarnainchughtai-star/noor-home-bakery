@@ -68,3 +68,55 @@ if (
     filterCakes("all");
 }
 
+
+// Whatsapp Link generation and size selection.
+
+const WHATSAPP_NUMBER = "92XXXXXXXXXX";
+
+function createWhatsAppLink(cakeName, cakeSize) {
+
+    const message = `
+        Hello Noor Home Bakery!
+
+        I would like to pre-order: 
+
+        Cake: ${cakeName}
+        Size: ${cakeSize}
+
+        Please confirm availability and delivery details.
+
+        Thank you!
+    `;
+
+    const encodedMessage = encodeURIComponent(message);
+
+    const whatsappURL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodedMessage}`;
+
+    return whatsappURL;
+
+}
+
+
+cakeCards.forEach(function (card) {
+
+    const cakeNameEl = card.querySelector("h3");
+    const sizeSelector = card.querySelector(".cake-size");
+    const orderLink = card.querySelector(".cake-order-link");
+
+    if (!cakeNameEl || !sizeSelector || !orderLink) {
+        return;
+    }
+
+    const cakeName = cakeNameEl.textContent.trim();
+
+    function updateOrderLink() {
+        
+        const selectedSize = sizeSelector.value;
+        orderLink.href = createWhatsAppLink(cakeName, selectedSize);
+    }
+
+    sizeSelector.addEventListener("change", updateOrderLink);
+
+    updateOrderLink();
+
+})

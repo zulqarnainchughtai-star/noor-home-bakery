@@ -235,6 +235,32 @@ main {
 }
 
 
+/* =========== Size Selector Design =========== */
+
+.cake-card label {
+    margin: 0 16px 6px;
+    color: var(--color-primary);
+    font-weight: bold;
+}
+
+.cake-size {
+    width: calc(100% - 32px);
+    margin: 0 16px 6px;
+    padding: 12px;
+    min-height: 44px;
+
+    border: 1px solid var(--color-secondary);
+
+    background-color: var(--color-background);
+
+    font-family: var(--font-body);
+    font-size: 1 rem;
+    cursor: pointer;
+}
+
+
+
+
 /* ========== Responsive Design ========== */
 
 #about,
